@@ -1,0 +1,20 @@
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8\Fraction Calculator\bin\Debug\Fraction Calculator.exe.config
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8\Fraction Calculator\bin\Debug\Fraction Calculator.exe
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8\Fraction Calculator\bin\Debug\Fraction Calculator.pdb
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8\Fraction Calculator\obj\Debug\Fraction Calculator.csproj.AssemblyReference.cache
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8\Fraction Calculator\obj\Debug\Fraction_Calculator.Form1.resources
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8\Fraction Calculator\obj\Debug\Fraction_Calculator.Properties.Resources.resources
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8\Fraction Calculator\obj\Debug\Fraction Calculator.csproj.GenerateResource.cache
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8\Fraction Calculator\obj\Debug\Fraction Calculator.csproj.CoreCompileInputs.cache
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8\Fraction Calculator\obj\Debug\Fraction Calculator.exe
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8\Fraction Calculator\obj\Debug\Fraction Calculator.pdb
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8_GUI Fraction Calculator\Fraction Calculator\bin\Debug\Fraction Calculator.exe.config
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8_GUI Fraction Calculator\Fraction Calculator\bin\Debug\Fraction Calculator.exe
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8_GUI Fraction Calculator\Fraction Calculator\bin\Debug\Fraction Calculator.pdb
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8_GUI Fraction Calculator\Fraction Calculator\obj\Debug\Fraction Calculator.csproj.AssemblyReference.cache
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8_GUI Fraction Calculator\Fraction Calculator\obj\Debug\Fraction_Calculator.Form1.resources
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8_GUI Fraction Calculator\Fraction Calculator\obj\Debug\Fraction_Calculator.Properties.Resources.resources
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8_GUI Fraction Calculator\Fraction Calculator\obj\Debug\Fraction Calculator.csproj.GenerateResource.cache
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8_GUI Fraction Calculator\Fraction Calculator\obj\Debug\Fraction Calculator.csproj.CoreCompileInputs.cache
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8_GUI Fraction Calculator\Fraction Calculator\obj\Debug\Fraction Calculator.exe
+E:\Centennial_College\Semester_2\COMP 123-Programming 2\Assignments\Assignment_8_GUI Fraction Calculator (W10)\Assignment_8_GUI Fraction Calculator\Fraction Calculator\obj\Debug\Fraction Calculator.pdb
